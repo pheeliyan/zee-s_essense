@@ -1,0 +1,27 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ringGrad" x1="34" y1="32" x2="220" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163D34"/>
+      <stop offset="0.52" stop-color="#61D2BF"/>
+      <stop offset="1" stop-color="#F4C95D"/>
+    </linearGradient>
+    <linearGradient id="dropGrad" x1="86" y1="44" x2="170" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4C95D"/>
+      <stop offset="1" stop-color="#E6A741"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="48" fill="#F5EFE7"/>
+  <circle cx="128" cy="128" r="90" stroke="url(#ringGrad)" stroke-width="8"/>
+
+  <path d="M128 44C106 76 82 84 82 112C82 141 104 164 128 164C152 164 174 141 174 112C174 84 150 76 128 44Z" fill="url(#dropGrad)" opacity="0.95"/>
+  <path d="M128 66C118 78 106 87 106 102C106 119 119 130 128 130C137 130 150 119 150 102C150 87 138 78 128 66Z" fill="#FFF7EA" fill-opacity="0.7"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="128" y="104" fill="#163D34" font-size="28" font-weight="800" letter-spacing="2">ZEE'S</text>
+    <text x="128" y="148" fill="#0F2D26" font-size="22" font-weight="700" letter-spacing="4">ESSENSE</text>
+  </g>
+
+  <path d="M72 176L78 190L92 196L78 202L72 216L66 202L52 196L66 190L72 176Z" fill="#61D2BF"/>
+  <path d="M188 176L192 186L202 190L192 194L188 204L184 194L174 190L184 186L188 176Z" fill="#F4C95D"/>
+</svg>

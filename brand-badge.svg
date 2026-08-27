@@ -1,0 +1,27 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="96" y1="72" x2="414" y2="424" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163D34"/>
+      <stop offset="0.52" stop-color="#61D2BF"/>
+      <stop offset="1" stop-color="#F4C95D"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="150" y1="108" x2="348" y2="324" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F0"/>
+      <stop offset="1" stop-color="#F4C95D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="104" fill="#F5EFE7"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="url(#g1)" stroke-width="14"/>
+
+  <path d="M256 94C222 142 174 162 174 214C174 271 215 314 256 314C297 314 338 271 338 214C338 162 290 142 256 94Z" fill="url(#g2)" opacity="0.96"/>
+  <path d="M256 138C239 160 214 176 214 209C214 239 234 259 256 259C278 259 298 239 298 209C298 176 273 160 256 138Z" fill="#FFFFFF" fill-opacity="0.52"/>
+
+  <g fill="#163D34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <text x="256" y="214" font-size="52" font-weight="900" letter-spacing="2">ZEE'S</text>
+    <text x="256" y="278" font-size="38" font-weight="700" letter-spacing="6">ESSENSE</text>
+  </g>
+
+  <path d="M154 336L166 356L186 368L166 380L154 400L142 380L122 368L142 356L154 336Z" fill="#61D2BF"/>
+  <path d="M358 336L366 351L382 359L366 367L358 382L350 367L334 359L350 351L358 336Z" fill="#F4C95D"/>
+</svg>
